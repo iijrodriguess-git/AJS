@@ -3,7 +3,7 @@
 Site institucional e interativo da **AJS TRANSPORTES**, empresa especializada em fretamento de ônibus, aluguel de vans e carros executivos.
 
 🔗 **Demonstração ao vivo:**  
-[https://iijrodriguess-git.github.io/AJS](https://iijrodriguess-git.github.io/AJS)
+[https://iijrodriguess-git.github.io/AJS/](https://iijrodriguess-git.github.io/AJS/)
 
 ---
 
